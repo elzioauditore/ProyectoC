@@ -1,0 +1,6 @@
+PS C:\instructorNuevo> git config --global user.email "foxyoming@gmail.com"
+PS C:\instructorNuevo> git config --global user.name "elzioauditore"
+PS C:\instructorNuevo> git config --global init.defaultBranch main
+PS C:\instructorNuevo> git init
+Initialized empty Git repository in C:/instructorNuevo/.git/
+PS C:\instructorNuevo> 
